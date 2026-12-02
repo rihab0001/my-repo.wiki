@@ -8,3 +8,11 @@ It allows users to:
 - Track changes
 - Manage issues
 - Collaborate with others
+
+
+## Python Code Example
+
+```python
+def hello():
+    print("Hello, GitHub!")
+```
